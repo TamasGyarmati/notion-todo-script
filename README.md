@@ -33,7 +33,7 @@ To run this automatically, add the following as **Repository Secrets** in your G
 
 - `restart_week.py`: The main Python script containing the logic and API calls.
 - `requirements.txt`: Lists the necessary Python dependencies.
-- `.github/workflows/daily_reset.yml`: The GitHub Actions workflow file that triggers the script daily at 04:00 UTC.
+- `.github/workflows/daily_reset.yml`: The GitHub Actions workflow that runs the script. It is started by an external cron-job.org job on Sundays and Mondays at 03:00 (Europe/Budapest), or manually from the Actions tab.
 
 ## Local Execution
 

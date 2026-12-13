@@ -1,8 +1,8 @@
 name: Notion Weekly Reset
 
+# Started by cron-job.org through the workflow_dispatch API, because GitHub's
+# own schedule trigger was running up to 9 hours late.
 on:
-  schedule:
-    - cron: '23 2 * * 0,1'
   workflow_dispatch:
 
 jobs:
